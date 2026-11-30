@@ -22,3 +22,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Finisher revision: entry is a single deterministic line, capped at 140
+# characters; no network, no randomness, stdlib only.
